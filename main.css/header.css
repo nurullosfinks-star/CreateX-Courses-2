@@ -1,0 +1,157 @@
+.background {
+    background-color: rgba(254, 212, 195, 0.799);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.nav-left {
+    display: flex;
+    gap: 60px;
+    align-items: center;
+}
+
+.nav-left-list {
+    display: flex;
+    gap: 40px;
+    cursor: pointer;
+}
+
+.nav-list-li {
+    color: #424551;
+    transition: 250ms all ease;
+}
+
+.nav-list-li:hover {
+    color: #FF3F3A;
+    transition: 250ms all ease;
+}
+
+.nav-right {
+    display: flex;
+    gap: 36px;
+    align-items: center;
+    cursor: pointer;
+}
+
+.nav-right-btn {
+    width: 207px;
+    padding: 10px 0;
+    background-color: #FF3F3A;
+    border: 2px solid #FF3F3A;
+    border-radius: 4px;
+    color: #fff;
+    font-weight: 700;
+    transition: 250ms all ease;
+}
+
+.nav-right-btn:hover {
+    background-color: transparent;
+    border: 2px solid #FF3F3A;
+    border-radius: 4px;
+    color: #FF3F3A;
+    transition: 250ms all ease;
+}
+
+.nav-right-list {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.header-title {
+    width: 600px;
+    color: #1E212C;
+    font-weight: 900;
+    font-size: 69px;
+    letter-spacing: 1px;
+    line-height: 130%;
+    vertical-align: middle;
+    padding-left: 20px;
+}
+
+.header-btn-left {
+    width: 148px;
+    padding: 10px 0;
+    background-color: transparent;
+    color: #FF3F3A;
+    border-radius: 4px;
+    border: 2px solid #FF3F3A;
+    font-weight: 700;
+    transition: 250ms all ease;
+}
+
+.header-btn-left:hover {
+    background-color: #FF3F3A;
+    border: 2px solid #FF3F3A;
+    color: #fff;
+    transition: 250ms all ease;
+}
+
+.header-btn-right {
+    width: 200px;
+    padding: 10px 0;
+    background-color: #FF3F3A;
+    color: #fff;
+    border-radius: 4px;
+    border: 2px solid #FF3F3A;
+    font-weight: 700;
+    transition: 250ms all ease;
+}
+
+.header-btn-right:hover {
+    background-color: transparent;
+    color: #FF3F3A;
+    border: 2px solid #FF3F3A;
+    transition: 250ms all ease;
+}
+
+.header-btn {
+    display: flex;
+    gap: 24px;
+    padding-left: 20px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    width: 496px;
+    gap: 42px;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 128px;
+    gap: 100px;
+}
+.Goals{
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    padding-top: 150px;
+    padding-bottom: 80px;
+    align-items: center;
+}
+.our-goals{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1E212C;
+}
+.Students{
+    font-size: 46px;
+    font-weight: 900;
+    line-height: 130%;
+    vertical-align: middle;
+}
+.tochka{
+    width: 8px;
+    height: 8px;
+    background-color: #FF3F3A;
+    border-radius: 50%;
+}

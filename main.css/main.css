@@ -1,0 +1,19 @@
+@import url('./about.css');
+@import url('./Fisher.css');
+@import url('./footer.css');
+@import url('./for-whom.css');
+@import url('./global.css');
+@import url('./header-courses.css');
+@import url('./input.css');
+@import url(./Lectures.css);
+@import url('./main-steps.css');
+@import url('./teacher.css');
+@import url('./That\'s.css');
+@import url('./what.css');
+@import url('./why-createx.css');
+@import url('./header.css');
+
+:root{
+    --maincolor: #FF3F3A;
+    --titlecolor: #1E212C;
+}

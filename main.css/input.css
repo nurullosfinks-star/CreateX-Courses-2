@@ -1,0 +1,90 @@
+.input {
+    padding: 48px 60px;
+    margin-top: 100px;
+    background-color: rgba(254, 212, 195, 0.799);
+    border-radius: 10px;
+    transition: 300ms ease;
+}
+.input:hover {
+    transform: scale(1.03);
+    transition: 300ms ease;
+    box-shadow: 0px 0px 8px 0px black;
+}
+
+.input-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-top-list {
+    display: flex;
+    gap: 24px;
+}
+
+.input-top-text {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: var(--titlecolor);
+}
+
+.input-top-right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.input-header-title {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 32px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: var(--titlecolor);
+}
+
+.input-bottom {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 32px;
+    gap: 24px;
+}
+
+.input-bottom-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #424551;
+}
+
+.input-bottom-input {
+    border: 1px;
+    width: 248px;
+    padding: 11.5px 16px;
+    border-radius: 4px;
+    border: 1px solid gray;
+}
+
+.input-btn {
+    color: #fff;
+    background-color: var(--maincolor);
+    border: 2px solid var(--maincolor);
+    border-radius: 5px;
+    font-weight: 700;
+    padding: 0 32px;
+}
+.input-btn:hover {
+    color: var(--maincolor);
+    background-color: transparent;
+    border: 2px solid var(--maincolor);
+    transition: 300ms ease;
+}

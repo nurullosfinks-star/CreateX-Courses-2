@@ -1,0 +1,45 @@
+.Fisher {
+    display: flex;
+    gap: 135px;
+    padding: 147px 0;
+    align-items: center;
+}
+
+.fisher-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+}
+
+.fisher-web {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+.fisher-right {
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+
+.fisher-top-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: #787A80;
+}
+
+.fisher-top-title {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--titlecolor);
+}

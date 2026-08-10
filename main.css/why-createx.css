@@ -1,0 +1,57 @@
+.who-we-are {
+    display: flex;
+    justify-content: center;
+    gap: 135px;
+    align-items: center;
+    padding-top: 180px;
+}
+
+.who {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 150%;
+    letter-spacing: 1px;
+    color: #1E212C;
+    text-transform: uppercase;
+}
+.just-why{
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+}
+.Why {
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    color: #1E212C;
+}
+
+.who-list {
+    width: 390px;
+    display: flex;
+    gap: 16px;
+    flex-direction: column;
+    line-height: 160%;
+    color: #424551;
+    font-weight: 400;
+}
+
+.more-btn {
+    width: 161px;
+    padding: 10px 32px;
+    border: 2px solid #FF3F3A;
+    background-color: #FF3F3A;
+    border-radius: 4px;
+    color: #fff;
+    transition: 250ms all ease;
+}
+
+.more-btn:hover {
+    width: 161px;
+    padding: 10px 32px;
+    border: 2px solid #FF3F3A;
+    color: #FF3F3A;
+    background-color: transparent;
+    border-radius: 4px;
+    transition: 250ms all ease;
+}

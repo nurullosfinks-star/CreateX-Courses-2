@@ -1,0 +1,131 @@
+.Events {
+    text-align: center;
+    padding-top: 80px;
+}
+
+.Workshop {
+    background-color: rgba(254, 212, 195, 0.799);
+}
+
+.o5 {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.five {
+    font-size: 48px;
+    font-weight: 900;
+    line-height: 130%;
+    letter-spacing: 1px;
+    color: #FF3F3A;
+}
+
+.time-card {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #FFFFFF;
+    padding: 32px 40px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 8px 0px black;
+    transition: 300ms ease;
+    width: 1230px;
+}
+
+.time-card:hover {
+    box-shadow: 0px 0px 16px 0px black;
+    transform: scale(1.01);
+    transition: 300ms ease;
+}
+
+.August {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 150%;
+}
+
+.t1100 {
+    color: #787A80;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+}
+
+.view-more-btn {
+    width: 136px;
+    padding: 10px 0;
+    background-color: transparent;
+    border: 2px solid #FF3F3A;
+    color: #FF3F3A;
+    border-radius: 4px;
+}
+
+.view-more-btn:hover {
+    background-color: #FF3F3A;
+    color: #FFFFFF;
+}
+
+.view-more-btn1 {
+    width: 136px;
+    padding: 10px 0;
+    background-color: transparent;
+    border: 2px solid #FF3F3A;
+    color: #FF3F3A;
+    border-radius: 4px;
+    margin-left: 240px;
+}
+
+.view-more-btn1:hover {
+    background-color: #FF3F3A;
+    color: #FFFFFF;
+}
+
+.time {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.want-mare {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-left: 350px;
+    padding-bottom: 85px;
+}
+
+.you {
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 150%;
+}
+
+.nav-right-btn1 {
+    background-color: #FF3F3A;
+    border: 2px solid #FF3F3A;
+    padding: 20px 40px;
+    border-radius: 4px;
+    color: #FFFFFF;
+    width: 220px;
+    transition: 300ms ease;
+    font-weight: 700;
+}
+
+.nav-right-btn1:hover {
+    background-color: transparent;
+    border: 2px solid #FF3F3A;
+    padding: 20px 40px;
+    border-radius: 4px;
+    color: #FF3F3A;
+    width: 220px;
+    transition: 300ms ease;
+}
+
+.explore {
+    font-size: 16px;
+    font-weight: 700;
+}

@@ -1,0 +1,69 @@
+.for-whom {
+    display: flex;
+    padding-top: 180px;
+    padding-bottom: 126px;
+    justify-content: space-between;
+}
+
+.for {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 150%;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--titlecolor);
+}
+
+.whom {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--titlecolor);
+    width: 492px;
+}
+
+.fori-li {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+    padding-bottom: 4px;
+    width: 564px;
+    align-items: center;
+    display: flex;
+    gap: 10px;
+}
+
+.fori-li2 {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    padding-bottom: 4px;
+    color: #424551;
+    display: flex;
+    gap: 10px;
+}
+
+.for-list {
+    display: flex;
+    flex-direction: column;
+    padding-top: 100px;
+}
+
+.who-left-img {
+    padding-right: 15px;
+    position: relative;
+    bottom: 15px;
+}
+.who-left-img2 {
+    padding-right: 15px;
+    position: relative;
+    bottom: 33px;
+}

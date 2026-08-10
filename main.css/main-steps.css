@@ -1,0 +1,71 @@
+.main-steps {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 100px;
+}
+
+.steps-div {
+    display: flex;
+    flex-direction: column;
+    width: 400px;
+    gap: 12px;
+    padding: 10px;
+    transition: 300ms ease;
+    border-radius: 7px;
+}
+
+
+
+
+.steps-div:hover {
+    transform: scale(1.01);
+    box-shadow: 0px 0px 5px 0px black;
+    transition: 300ms ease;
+    border-radius: 7px;
+}
+.steps-div:hover .steps-number{
+    color: var(--maincolor);
+    transition: 300ms ease;
+}
+.steps-div:hover .steps-line{
+    color: var(--maincolor);
+    transition: 300ms ease;
+}
+
+.steps-number {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #D7DADD;
+    display: inline;
+}
+
+
+.steps-line {
+    color: #D7DADD;
+    display: inline;
+    padding-left: 22px;
+}
+
+.steps-title {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: var(--titlecolor);
+}
+
+.steps-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #787A80;
+}

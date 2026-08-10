@@ -1,0 +1,131 @@
+.about-the-course {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 135px;
+    padding: 120px 0;
+}
+
+.about-left {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    gap: 48px;
+}
+
+.about-left-top-title {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 46px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--titlecolor);
+    padding-bottom: 40px;
+}
+
+.about-left-bottom-title {
+    font-family: Lato;
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    color: var(--titlecolor);
+    padding-bottom: 24px;
+}
+
+.about-left-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+}
+
+.about-left-li {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #424551;
+    padding-bottom: 4px;
+    align-items: center;
+}
+
+.about-left-img {
+    padding-right: 16px;
+    position: relative;
+    top: 3px;
+}
+
+.about-right {
+    width: 495px;
+    box-shadow: 0px 0px 4px 0px black;
+    border-radius: 10px;
+    transition: 300ms ease;
+    padding: 40px 32px;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.about-right:hover {
+    box-shadow: 0px 0px 10px 0px black;
+    transform: scale(1.03);
+    transition: 300ms ease;
+}
+
+.about-right-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.about-right-title {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 14px;
+    line-height: 150%;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--titlecolor);
+}
+
+.about-right-time {
+    font-family: Lato;
+    font-weight: 900;
+    font-size: 24px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color: var(--maincolor);
+}
+
+.about-right-text {
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 160%;
+    letter-spacing: 0%;
+    color: #787A80;
+}
+
+.about-right-btn {
+    width: 431;
+    border-radius: 4px;
+    padding: 10px 32px;
+    border: 2px solid var(--maincolor);
+    background-color: var(--maincolor);
+    color: #fff;
+    font-weight: 600;
+    transition: 300ms ease;
+}
+.about-right-btn:hover {
+    width: 431;
+    border-radius: 4px;
+    padding: 10px 32px;
+    border: 2px solid var(--maincolor);
+    background-color: transparent;
+    color: var(--maincolor);
+    transition: 300ms ease;
+}
